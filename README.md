@@ -61,3 +61,4 @@ Flutter/Dart Developer, MS IT in progress (Quantum-Safe Cybersecurity), Sargodha
 
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
+- Medium: https://medium.com/@msohailabbaskalyar
