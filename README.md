@@ -1,6 +1,6 @@
 # Expense & Bill Tracker
 
-An unpublished Flutter portfolio project by **M Sohail Abbas Kalyar** (Sargodha, Pakistan).
+An unpublished Flutter portfolio project by **Muhammad Sohail Abbas** (Sargodha, Pakistan).
 This is a complete starter app with sample data and in-memory state. It is **not
 published on the Play Store** and has no backend — data resets when the app restarts.
 
@@ -56,9 +56,9 @@ docs/VIBE_CODING_NOTES.md      Extension prompts and manual test checklist
 
 ## Author
 
-**M Sohail Abbas Kalyar** — Computer Science Teacher & Lab In-Charge,
+**Muhammad Sohail Abbas** — Computer Science Teacher & Lab In-Charge,
 Flutter/Dart Developer, MS IT in progress (Quantum-Safe Cybersecurity), Sargodha.
 
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
-- Medium: https://medium.com/@msohailabbaskalyar
+- Medium: https://medium.com/@sohailabbaskalyar
